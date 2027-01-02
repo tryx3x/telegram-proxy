@@ -1,12 +1,13 @@
 # MTProto Азия
-# Обновлено: 2027-01-02 05:12 UTC
-# Прокси: 8
+# Обновлено: 2027-01-02 13:13 UTC
+# Прокси: 9
 
+tg://proxy?server=barsik.subaru-volga.com&port=443&secret=ee04daa35f7150d1d16c43f270c26831086a61726b6f2e6d79726b612e6469676974616c
+tg://proxy?server=4x4.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
 tg://proxy?server=awd.subaru-volga.com&port=443&secret=ee54701e1686de96a44721501a7bee9e4c6c796e657474652e6d79726b612e6469676974616c
-tg://proxy?server=parts.kemerovo.online&port=443&secret=ee1111222233334444555566667777888874342e6d79726b612e6469676974616c
-tg://proxy?server=194.120.230.120&port=443&secret=dd79e7010200010007f0030386e24c3add
 tg://proxy?server=194.120.230.40&port=443&secret=dd79e7010200010007f0030386e24c3add
-tg://proxy?server=194.120.230.26&port=443&secret=dd79e7010200010007f0030386e24c3add
-tg://proxy?server=194.120.230.106&port=443&secret=dd79e7010200010007f0030386e24c3add
 tg://proxy?server=194.120.230.37&port=443&secret=dd79e7010200010007f0030386e24c3add
+tg://proxy?server=194.120.230.106&port=443&secret=dd79e7010200010007f0030386e24c3add
+tg://proxy?server=194.120.230.120&port=443&secret=dd79e7010200010007f0030386e24c3add
+tg://proxy?server=194.120.230.26&port=443&secret=dd79e7010200010007f0030386e24c3add
 tg://proxy?server=27.124.29.201&port=33306&secret=dd01cdd354110000000000000000415251
